@@ -6,14 +6,14 @@ Developed for **EE1010 – Maths for Electrical Engineering** at **IIT Hyderabad
 
 | Team Member | Roll Number |
 | :--- | :--- |
-| Jaideep Singh | `EE26BTECH11213` |
 | Mudit Gupta | `EE26BTECH11216` |
+| Jaideep Singh | `EE26BTECH11213` |
 
 ---
 
 ## Final Assembly
 
-| Completed Setup | Live LCD Readout |
+| Completed Setup | Setup |
 | :---: | :---: |
 | ![Completed PT100 thermometer assembly](figs/final.jpeg) | ![Real-time temperature readout on 16x2 LCD](figs/final1.jpeg) |
 
